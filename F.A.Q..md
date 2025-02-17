@@ -47,3 +47,12 @@ A. Absolutely but with proper batteries. We setup 3 digipeaters on top of 3 diff
 <img width="458" alt="image" src="https://github.com/user-attachments/assets/c22a4a1d-bcd3-47ae-84f4-708b0efd92c9" />
 
 ![light_gateway_plus_v_1_0_ta3f_1_setup1](https://github.com/user-attachments/assets/e520ee88-0757-4468-8b2e-732552db7605)
+
+![light_gateway_plus_v_1_0_ym3kcn_4_setup2](https://github.com/user-attachments/assets/e34be2a2-216e-44e4-8f0c-c1f78a6140af)
+
+**Q. What is the coldest temperature can LightGateway Plus can operate ?**
+
+A. So far we measured -11C (12F) with on board temperature sensor.
+
+<img width="667" alt="YM3VKV-16-coldest" src="https://github.com/user-attachments/assets/247178be-1db9-49d5-88a2-466f2634db91" />
+
