@@ -56,3 +56,8 @@ A. So far we measured -11C (12F) with on board temperature sensor.
 
 <img width="667" alt="YM3VKV-16-coldest" src="https://github.com/user-attachments/assets/247178be-1db9-49d5-88a2-466f2634db91" />
 
+**Q. How does the system handle periods of limited sunlight, such as long winter nights or heavily cloudy days?**
+
+A. During periods of insufficient sunlight when the solar panels cannot generate enough power to charge the batteries, the module automatically enters a deep sleep mode. This protective feature prevents battery damage that could occur from excessive discharge during low-power conditions. But this option only applicable for Digipeater mode.
+
+<img width="409" alt="image" src="https://github.com/user-attachments/assets/c61af95a-4105-428f-9217-2d8c889bf46b" />
