@@ -10,7 +10,7 @@ A. Yes, it does. However, you will need to purchase an OLED screen separately, e
 
 **Q. Can you share dimensioning for the mounting holes?**
 
-A. Soon
+![light_gateway_plus_v_1_0_dimensions](https://github.com/user-attachments/assets/8782ebe8-5fe8-4bb5-87b1-efe92e5c4957)
 
 **Q. I need LightGateway Plus for LoRa APRS, should I install any firmware?**
 
