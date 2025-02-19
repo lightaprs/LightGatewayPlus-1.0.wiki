@@ -24,9 +24,15 @@ A. Yes, LightGateway Plus supports 0.96-inch OLED displays. When purchasing a di
 
 ![light_gateway_plus_v_1_0_dimensions](https://github.com/user-attachments/assets/8782ebe8-5fe8-4bb5-87b1-efe92e5c4957)
 
-**Q. I need LightGateway Plus for LoRa APRS, should I install any firmware?**
+**Q. Do I need to install firmware to use LightGateway Plus for LoRa APRS?**
 
-A. No, you shouldn't. The LightGateway Plus is shipped preloaded with LoRaAPRS software. All you need to do is configure it using the web interface. Check out [LightLoRaAPRS](https://github.com/lightaprs/LightLoRaAPRS) repo for more information.
+A. No, no firmware installation is required. The LightGateway Plus comes with:
+
+* Pre-installed LoRaAPRS software
+* Ready for immediate use after configuration
+* Configuration can be done through the web interface
+
+For detailed setup instructions and configuration options, you can visit the LightLoRaAPRS repository at https://github.com/lightaprs/LightLoRaAPRS.
 
 **Q. Can I use LightGateway Plus as a Tracker?**
 
