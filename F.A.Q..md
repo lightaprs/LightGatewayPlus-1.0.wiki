@@ -1,10 +1,22 @@
-**Q. If I purchase LightGateway Plus, should I also purchase an antenna?**
+**Q. Do I need to purchase an additional antenna with the LightGateway Plus?**
 
-A. LightGateway Plus is shipped with a 433 MHz rubber duck antenna, allowing you to begin using the module immediately. However, please note that this antenna is low-cost and low-gain (2 dBi). Also this antenna is for indoor use only. Since LightGateway Plus is solar powered, you need and outdoor antenna.
+A. Yes, you should purchase an outdoor antenna. While the LightGateway Plus comes with a basic 433 MHz rubber duck antenna (2 dBi gain), this included antenna is:
 
-**Q. Does LightGateway Plus support 0.96 inch OLED screens?**
+* Designed for indoor use only
 
-A. Yes, it does. However, you will need to purchase an OLED screen separately, ensuring it has the correct pinout order (VCC, GND, SCL, SDA). 
+* Low-gain and low-cost
+
+* Not suitable for the device's intended outdoor operation
+
+Since the LightGateway Plus is solar-powered and meant to be installed outdoors, an external outdoor-rated antenna is required for proper operation.
+
+**Q. Is LightGateway Plus compatible with 0.96-inch OLED displays?**
+
+A. Yes, LightGateway Plus supports 0.96-inch OLED displays. When purchasing a display separately, ensure it meets these requirements:
+
+* I2C interface
+* Correct pinout sequence: VCC, GND, SCL, SDA
+* Operating voltage compatible with the module's specifications
 
 ![light_gateway_plus_v_1_0_with_display](https://github.com/user-attachments/assets/ae0f1b02-cb9f-4dd8-b233-e89f364c1663)
 
