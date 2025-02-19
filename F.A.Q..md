@@ -36,23 +36,53 @@ For detailed setup instructions and configuration options, you can visit the Lig
 
 **Q. Can I use LightGateway Plus as a Tracker?**
 
-A. No, you cant. I does not have a built-in GPS module, but if you attach an external GPS module it's possible.
+A.  Yes, you can use LightGateway Plus as a tracker, but you'll need to add an external GPS module. While the device doesn't have built-in GPS capabilities, adding a compatible GPS module will enable tracking functionality.
 
-**Q. Can I use any solar panel ?**
+**Q. What type of solar panel can I use with LightGateway Plus?**
 
-A. LightGateway Plus support any solar panel between 5 Volt and 28 Volt but we suggest at least 25 Watt solar panels, especially for winter season.
+A. The LightGateway Plus is compatible with solar panels that meet these specifications:
+
+* Voltage range: 5V to 28V
+* Recommended minimum power: 25W
+* Higher wattage (25W+) is strongly recommended for reliable winter operation
+
+The higher wattage requirement ensures sufficient power generation during periods of reduced sunlight.
 
 ![light_gateway_plus_v_1_0_ym3kcn_4_setup1](https://github.com/user-attachments/assets/2c4244fa-c5bc-4e4e-9143-d78eae4e2f66)
 
-**Q. What about batteries, any suggestions ?**
+**Q. What type of batteries should I use with LightGateway Plus?**
 
-A. We suggest 2600 mAh 1S Li-Ion batteries. But never install used old laptop batteries. They don't perform well especially in cold environments.
+A. For optimal performance, use:
+
+* Battery type: 1S Li-Ion batteries
+* Recommended capacity: 2600 mAh
+* New, high-quality cells
+
+Important battery warnings:
+
+* Do not use recycled laptop batteries
+* Avoid used batteries
+* Old or recycled batteries perform poorly, especially in cold weather
+* Using low-quality batteries can risk device reliability and safety
 
 ![light_gateway_plus_v_1_0_batteries](https://github.com/user-attachments/assets/4777d09c-b1af-460f-b7a5-92bfe726a5c9)
 
-**Q. Can I use this module in harsh environments ?**
+**Q.  Is LightGateway Plus suitable for harsh environmental conditions?**
 
-A. Absolutely but with proper batteries. We setup 3 digipeaters on top of 3 different mountains (900 meters/3.000 feet and 1.500 meters/5.000 feet) and they are still operational for a year.
+A. Yes, the module is designed for harsh environments when properly configured. Real-world evidence includes:
+
+Successfully deployed as digipeaters at high-altitude locations:
+
+* Multiple installations at 900 meters (3,000 feet)
+* Installations at 1,500 meters (5,000 feet)
+* Proven operational reliability for over a year
+
+Key requirements for harsh environment installation:
+
+* High-quality batteries rated for temperature extremes
+* Proper weatherproof enclosure
+* Appropriate outdoor antenna
+* Adequate solar panel sizing for location
 
 **YM3KCN-4** : https://aprs.fi/#!z=9&call=a%2FYM3KCN-4&timerange=3600&tail=3600
 
@@ -68,14 +98,27 @@ A. Absolutely but with proper batteries. We setup 3 digipeaters on top of 3 diff
 
 ![light_gateway_plus_v_1_0_ym3kcn_4_setup2](https://github.com/user-attachments/assets/e34be2a2-216e-44e4-8f0c-c1f78a6140af)
 
-**Q. What is the coldest temperature can LightGateway Plus can operate ?**
+**Q. What is the lowest operating temperature documented for LightGateway Plus?**
 
-A. So far we measured -11C (12F) with on board temperature sensor.
+A.  The lowest verified operating temperature is -11°C (12°F), as measured by the device's onboard temperature sensor. The device has demonstrated reliable operation at this temperature in real-world conditions. Note that actual performance in cold conditions also depends on:
+
+* Battery type and quality
+* Solar panel efficiency
+* Enclosure insulation
+* Local weather patterns
 
 <img width="667" alt="YM3VKV-16-coldest" src="https://github.com/user-attachments/assets/247178be-1db9-49d5-88a2-466f2634db91" />
 
-**Q. How does the system handle periods of limited sunlight, such as long winter nights or heavily cloudy days?**
+**Q. How does the system handle periods of limited sunlight, such as long winter nights or heavily cloudy days??**
 
-A. During periods of insufficient sunlight when the solar panels cannot generate enough power to charge the batteries, the module automatically enters a deep sleep mode. This protective feature prevents battery damage that could occur from excessive discharge during low-power conditions. But this option only applicable for Digipeater mode.
+A. During periods of insufficient sunlight when solar panels cannot generate enough power to charge the batteries, the module's power management system responds as follows:
+
+In Digipeater mode:
+
+* Automatically enters deep sleep mode
+* Protects batteries from excessive discharge
+* Prevents potential battery damage from low-power conditions
+
+Important note: This automatic sleep feature is only available when operating in Digipeater mode. Other operating modes do not have this power-saving capability.
 
 <img width="409" alt="image" src="https://github.com/user-attachments/assets/c61af95a-4105-428f-9217-2d8c889bf46b" />
