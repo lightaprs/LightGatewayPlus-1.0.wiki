@@ -100,14 +100,14 @@ Key requirements for harsh environment installation:
 
 **Q. What is the lowest operating temperature documented for LightGateway Plus?**
 
-A.  The lowest verified operating temperature is -11°C (12°F), as measured by the device's onboard temperature sensor. The device has demonstrated reliable operation at this temperature in real-world conditions. Note that actual performance in cold conditions also depends on:
+A.  The lowest verified operating temperature is -15°C (5°F), as measured by the device's onboard temperature sensor. The device has demonstrated reliable operation at this temperature in real-world conditions. Note that actual performance in cold conditions also depends on:
 
 * Battery type and quality
 * Solar panel efficiency
 * Enclosure insulation
 * Local weather patterns
 
-<img width="667" alt="YM3VKV-16-coldest" src="https://github.com/user-attachments/assets/247178be-1db9-49d5-88a2-466f2634db91" />
+<img width="434" alt="YM3VKV-16-coldes2" src="https://github.com/user-attachments/assets/c9c79526-309f-42d6-92c6-47cb1ef28f20" />
 
 **Q. How does the system handle periods of limited sunlight, such as long winter nights or heavily cloudy days??**
 
